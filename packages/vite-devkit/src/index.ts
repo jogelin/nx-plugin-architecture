@@ -1,1 +1,1 @@
-export * from './lib/vite-devkit.js';
+export * from './lib/create-vite-nodes.js';

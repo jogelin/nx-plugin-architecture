@@ -1,9 +1,14 @@
 {
   "generators": {
-    "react-project": {
-      "factory": "./dist/generators/react-project/react-project",
-      "schema": "./dist/generators/react-project/schema.json",
-      "description": "react-project generator"
+    "library-project": {
+      "factory": "./dist/generators/library-project/library-project",
+      "schema": "./dist/generators/library-project/schema.json",
+      "description": "Creates a React library project with opinionated defaults (Vite, Vitest, ESLint)"
+    },
+    "application-project": {
+      "factory": "./dist/generators/application-project/application-project",
+      "schema": "./dist/generators/application-project/schema.json",
+      "description": "Creates a React application project with opinionated defaults (Vite, Vitest, ESLint)"
     }
   }
 }

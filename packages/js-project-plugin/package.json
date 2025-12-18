@@ -2,6 +2,7 @@
   "name": "@huge-nx/js-project-plugin",
   "version": "0.0.1",
   "private": true,
+  "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -12,6 +13,12 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "default": "./dist/index.js"
+    },
+    "./nx-plugin": {
+      "@huge-nx/source": "./src/nx-plugin.ts",
+      "types": "./dist/nx-plugin.d.ts",
+      "import": "./dist/nx-plugin.js",
+      "default": "./dist/nx-plugin.js"
     }
   },
   "nx": {
@@ -44,6 +51,21 @@
     }
   },
   "dependencies": {
-    "tslib": "^2.3.0"
-  }
+    "@nx/devkit": "22.3.1",
+    "tslib": "^2.3.0",
+    "vitest": "^4.0.0",
+    "yaml": "^2.7.0"
+  },
+  "peerDependencies": {
+    "@huge-nx/eslint-devkit": "workspace:*",
+    "@huge-nx/js-devkit": "workspace:*",
+    "@huge-nx/plugin-devkit": "workspace:*",
+    "@nx/js": ">=20.0.0"
+  },
+  "generators": "./generators.json",
+  "files": [
+    "dist",
+    "!**/*.tsbuildinfo",
+    "generators.json"
+  ]
 }

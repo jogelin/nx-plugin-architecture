@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/schema",
+  "$id": "SyncPnpmCatalog",
+  "title": "Sync pnpm catalog",
+  "description": "Synchronizes the pnpm catalog with workspace dependencies.",
+  "type": "object",
+  "properties": {},
+  "required": []
+}

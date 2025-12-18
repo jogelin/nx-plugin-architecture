@@ -36,7 +36,7 @@ export default defineConfig(() => ({
     },
     rollupOptions: {
       // External packages that should not be bundled into your library.
-      external: [],
+      external: ['@nx/devkit', '@nx/js', '@nx/vitest', /^@nx\/js\//, /^@nx\/vitest\//],
     },
   },
   test: {

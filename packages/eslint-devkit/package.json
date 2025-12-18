@@ -15,5 +15,8 @@
       "default": "./dist/index.js"
     }
   },
-  "dependencies": {}
+  "peerDependencies": {
+    "@nx/devkit": ">=20.0.0",
+    "@nx/eslint": ">=20.0.0"
+  }
 }

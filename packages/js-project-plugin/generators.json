@@ -1,0 +1,14 @@
+{
+  "generators": {
+    "js-project": {
+      "factory": "./dist/generators/js-project/js-project",
+      "schema": "./dist/generators/js-project/schema.json",
+      "description": "Create a TypeScript library project with opinionated defaults"
+    },
+    "sync-pnpm-catalog": {
+      "factory": "./dist/generators/sync-pnpm-catalog/sync-pnpm-catalog",
+      "schema": "./dist/generators/sync-pnpm-catalog/schema.json",
+      "description": "Sync pnpm catalog with workspace dependencies"
+    }
+  }
+}

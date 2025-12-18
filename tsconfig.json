@@ -17,6 +17,9 @@
     },
     {
       "path": "./packages/vite-devkit"
+    },
+    {
+      "path": "./packages/plugin-devkit"
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/schema",
+  "$id": "ReactApplicationProject",
+  "title": "Create a React application project",
+  "description": "Creates a React application project with opinionated defaults (Vite, Vitest, ESLint).",
+  "type": "object",
+  "properties": {
+    "directory": {
+      "type": "string",
+      "description": "The directory where the application will be created.",
+      "$default": {
+        "$source": "argv",
+        "index": 0
+      },
+      "x-prompt": "Where should the application be created?"
+    },
+    "name": {
+      "type": "string",
+      "description": "Optional name override. If not provided, derived from directory."
+    }
+  },
+  "required": ["directory"]
+}
