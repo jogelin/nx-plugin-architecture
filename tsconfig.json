@@ -2,5 +2,21 @@
   "extends": "./tsconfig.base.json",
   "compileOnSave": false,
   "files": [],
-  "references": []
+  "references": [
+    {
+      "path": "./packages/react-project-plugin"
+    },
+    {
+      "path": "./packages/js-project-plugin"
+    },
+    {
+      "path": "./packages/js-devkit"
+    },
+    {
+      "path": "./packages/eslint-devkit"
+    },
+    {
+      "path": "./packages/vite-devkit"
+    }
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "generators": {
+    "react-project": {
+      "factory": "./dist/generators/react-project/react-project",
+      "schema": "./dist/generators/react-project/schema.json",
+      "description": "react-project generator"
+    }
+  }
+}
